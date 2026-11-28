@@ -1,4 +1,4 @@
-name: Telco CI CD  # Nombre del flujo
+name: movies CI CD  # Nombre del flujo
 on:  # Disparadores
   push:  # Al publicar cambios
     branches: [main]  # Solo main
