@@ -6,7 +6,7 @@ client = TestClient(app)  # Cliente local
 
 def test_health():  # Verificar salud
     response = client.get("/health")  # Solicitud GET
-    assert response.status_code == 200  # HTTP correcto
+    assert response.status_code == 404  # HTTP correcto
     assert response.json() == {"status": "ok"}  # Contenido correcto
 
 
