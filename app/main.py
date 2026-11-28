@@ -8,7 +8,7 @@ from app.schemas import MovieInput  # Esquema de peliculas
 ROOT = Path(__file__).resolve().parent.parent
 model = joblib.load(ROOT / "models" / "champion.joblib")
 
-app = FastAPI(title="Movies Success API Versión 2")
+app = FastAPI(title="Movies Success API")
 
 
 @app.get("/health")
